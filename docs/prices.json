@@ -1,546 +1,546 @@
 {
-  "updated": "2026-11-30T19:53:36.185Z",
+  "updated": "2026-12-02T03:52:28.293Z",
   "source": "Yahoo Finance（終値/遅延・参考値）",
   "count": 77,
   "prices": {
     "2413": {
-      "price": 1773.5,
-      "prevClose": 1738.5,
+      "price": 1712.5,
+      "prevClose": 1775,
       "currency": "JPY",
       "name": "M3 INC",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "2502": {
-      "price": 1751.5,
-      "prevClose": 1780,
+      "price": 1775,
+      "prevClose": 1789.5,
       "currency": "JPY",
       "name": "ASAHI GROUP HLDGS",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "2503": {
-      "price": 3103,
-      "prevClose": 3053,
+      "price": 3125,
+      "prevClose": 3162,
       "currency": "JPY",
       "name": "KIRIN HOLDINGS COMPANY LIMITED",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "2802": {
-      "price": 4259,
-      "prevClose": 4049,
+      "price": 4393,
+      "prevClose": 4009,
       "currency": "JPY",
       "name": "AJINOMOTO CO INC",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "2914": {
-      "price": 6027,
-      "prevClose": 5350,
+      "price": 5896,
+      "prevClose": 5527,
       "currency": "JPY",
       "name": "JAPAN TOBACCO INC",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "3382": {
-      "price": 2170,
-      "prevClose": 2112,
+      "price": 2190,
+      "prevClose": 2196,
       "currency": "JPY",
       "name": "SEVEN & I HOLDINGS CO LTD",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "3402": {
-      "price": 1451.5,
-      "prevClose": 1318,
+      "price": 1470.5,
+      "prevClose": 1361.5,
       "currency": "JPY",
       "name": "TORAY INDUSTRIES INC",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "3407": {
-      "price": 1596,
-      "prevClose": 1496,
+      "price": 1694.5,
+      "prevClose": 1527.5,
       "currency": "JPY",
       "name": "ASAHI KASEI CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "4063": {
-      "price": 5960,
-      "prevClose": 5459,
+      "price": 6058,
+      "prevClose": 5516,
       "currency": "JPY",
       "name": "SHIN-ETSU CHEMICAL CO",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "4307": {
-      "price": 6689,
-      "prevClose": 6135,
+      "price": 6782,
+      "prevClose": 6640,
       "currency": "JPY",
       "name": "NOMURA RESEARCH INSTITUTE",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "4385": {
-      "price": 3389,
-      "prevClose": 3300,
+      "price": 3442,
+      "prevClose": 3535,
       "currency": "JPY",
       "name": "MERCARI INC",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "4452": {
-      "price": 4102,
-      "prevClose": 4005,
+      "price": 4118,
+      "prevClose": 4081,
       "currency": "JPY",
       "name": "KAO CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "4502": {
-      "price": 7185,
-      "prevClose": 7060,
+      "price": 7122,
+      "prevClose": 7250,
       "currency": "JPY",
       "name": "TAKEDA PHARMACEUTICAL CO LTD",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "4519": {
-      "price": 7294,
-      "prevClose": 7075,
+      "price": 7189,
+      "prevClose": 7381,
       "currency": "JPY",
       "name": "CHUGAI PHARMACEUTICAL CO",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "4543": {
-      "price": 2568.5,
-      "prevClose": 2548.5,
+      "price": 2508,
+      "prevClose": 2682.5,
       "currency": "JPY",
       "name": "TERUMO CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "4568": {
-      "price": 2855.5,
-      "prevClose": 2737,
+      "price": 2834.5,
+      "prevClose": 2875,
       "currency": "JPY",
       "name": "DAIICHI SANKYO COMPANY LIMITED",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "4578": {
-      "price": 12800,
-      "prevClose": 12345,
+      "price": 12880,
+      "prevClose": 12800,
       "currency": "JPY",
       "name": "OTSUKA HLDGS CO LTD",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "4661": {
-      "price": 3742,
-      "prevClose": 3820,
+      "price": 3739,
+      "prevClose": 3872,
       "currency": "JPY",
       "name": "ORIENTAL LAND CO",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "4901": {
-      "price": 3811,
-      "prevClose": 3723,
+      "price": 3799,
+      "prevClose": 3836,
       "currency": "JPY",
       "name": "FUJIFILM HOLDINGS CORPORATION",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "5108": {
-      "price": 4307,
-      "prevClose": 4311,
+      "price": 4315,
+      "prevClose": 4330,
       "currency": "JPY",
       "name": "BRIDGESTONE CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "5401": {
-      "price": 699.5,
-      "prevClose": 670.7,
+      "price": 694.7,
+      "prevClose": 680,
       "currency": "JPY",
       "name": "NIPPON STEEL CORPORATION",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "5713": {
-      "price": 6542,
-      "prevClose": 5567,
+      "price": 6326,
+      "prevClose": 5747,
       "currency": "JPY",
       "name": "SUMITOMO METAL MINING CO",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6098": {
-      "price": 17190,
-      "prevClose": 17410,
+      "price": 17805,
+      "prevClose": 17245,
       "currency": "JPY",
       "name": "RECRUIT HOLDINGS CO LTD",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6146": {
-      "price": 45070,
-      "prevClose": 44650,
+      "price": 46610,
+      "prevClose": 42200,
       "currency": "JPY",
       "name": "DISCO CORPORATION",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6273": {
-      "price": 60450,
-      "prevClose": 59900,
+      "price": 62680,
+      "prevClose": 56430,
       "currency": "JPY",
       "name": "SMC CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6301": {
-      "price": 5937,
-      "prevClose": 5774,
+      "price": 6045,
+      "prevClose": 5639,
       "currency": "JPY",
       "name": "KOMATSU",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6326": {
-      "price": 2519,
-      "prevClose": 2381,
+      "price": 2490,
+      "prevClose": 2375.5,
       "currency": "JPY",
       "name": "KUBOTA CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6367": {
-      "price": 23585,
-      "prevClose": 23875,
+      "price": 23935,
+      "prevClose": 23860,
       "currency": "JPY",
       "name": "DAIKIN INDUSTRIES",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6501": {
-      "price": 5510,
-      "prevClose": 4974,
+      "price": 5523,
+      "prevClose": 5012,
       "currency": "JPY",
       "name": "HITACHI",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6503": {
-      "price": 4817,
-      "prevClose": 4622,
+      "price": 4932,
+      "prevClose": 4457,
       "currency": "JPY",
       "name": "MITSUBISHI ELECTRIC CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6594": {
-      "price": 1636,
-      "prevClose": 1685,
+      "price": 1637,
+      "prevClose": 1564,
       "currency": "JPY",
       "name": "NIDEC CORPORATION",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6701": {
-      "price": 4790,
-      "prevClose": 4338,
+      "price": 4856,
+      "prevClose": 4625,
       "currency": "JPY",
       "name": "NEC CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6702": {
-      "price": 3580,
-      "prevClose": 3364,
+      "price": 3618,
+      "prevClose": 3521,
       "currency": "JPY",
       "name": "FUJITSU",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6752": {
-      "price": 3005,
-      "prevClose": 2946.5,
+      "price": 3160,
+      "prevClose": 2767.5,
       "currency": "JPY",
       "name": "PANASONIC HOLDINGS CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6758": {
-      "price": 4462,
-      "prevClose": 4322,
+      "price": 4305,
+      "prevClose": 4448,
       "currency": "JPY",
       "name": "SONY GROUP CORPORATION",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6861": {
-      "price": 15130,
-      "prevClose": 14750,
+      "price": 15500,
+      "prevClose": 14310,
       "currency": "JPY",
       "name": "KEYENCE CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6902": {
-      "price": 1957.5,
-      "prevClose": 1925.5,
+      "price": 1957,
+      "prevClose": 1932,
       "currency": "JPY",
       "name": "DENSO CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6920": {
-      "price": 34850,
-      "prevClose": 33200,
+      "price": 37440,
+      "prevClose": 30550,
       "currency": "JPY",
       "name": "LASERTEC CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6954": {
-      "price": 5481,
-      "prevClose": 5344,
+      "price": 5629,
+      "prevClose": 5094,
       "currency": "JPY",
       "name": "FANUC CORPORATION",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "6981": {
-      "price": 5380,
-      "prevClose": 5400,
+      "price": 5738,
+      "prevClose": 4823,
       "currency": "JPY",
       "name": "MURATA MANUFACTURING CO",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7011": {
-      "price": 2825,
-      "prevClose": 2814.5,
+      "price": 3002,
+      "prevClose": 2622,
       "currency": "JPY",
       "name": "MITSUBISHI HEAVY INDUSTRIES",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7012": {
-      "price": 1645,
-      "prevClose": 1565.5,
+      "price": 1734,
+      "prevClose": 1491.5,
       "currency": "JPY",
       "name": "KAWASAKI HEAVY INDUSTRIES",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7201": {
-      "price": 271.7,
-      "prevClose": 269.4,
+      "price": 250.3,
+      "prevClose": 255.3,
       "currency": "JPY",
       "name": "NISSAN MOTOR CO",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7203": {
-      "price": 3409,
-      "prevClose": 3311,
+      "price": 3399,
+      "prevClose": 3377,
       "currency": "JPY",
       "name": "TOYOTA MOTOR CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7259": {
-      "price": 2175,
-      "prevClose": 2112.5,
+      "price": 2188,
+      "prevClose": 2140.5,
       "currency": "JPY",
       "name": "AISIN CORPORATION",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7267": {
-      "price": 1817,
-      "prevClose": 1739.5,
+      "price": 1807,
+      "prevClose": 1767,
       "currency": "JPY",
       "name": "HONDA MOTOR CO",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7269": {
-      "price": 2261,
-      "prevClose": 2183.5,
+      "price": 2169,
+      "prevClose": 2279.5,
       "currency": "JPY",
       "name": "SUZUKI MOTOR CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7270": {
-      "price": 2787.5,
-      "prevClose": 2694.5,
+      "price": 2774.5,
+      "prevClose": 2714.5,
       "currency": "JPY",
       "name": "SUBARU CORPORATION",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7733": {
-      "price": 1943.5,
-      "prevClose": 1904,
+      "price": 1951.5,
+      "prevClose": 1966.5,
       "currency": "JPY",
       "name": "OLYMPUS CORPORATION",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7741": {
-      "price": 24410,
-      "prevClose": 23740,
+      "price": 25105,
+      "prevClose": 23445,
       "currency": "JPY",
       "name": "HOYA CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7751": {
-      "price": 4999,
-      "prevClose": 4856,
+      "price": 5000,
+      "prevClose": 4989,
       "currency": "JPY",
       "name": "CANON INC",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7832": {
-      "price": 7325,
-      "prevClose": 7021,
+      "price": 7301,
+      "prevClose": 7405,
       "currency": "JPY",
       "name": "BANDAI NAMCO HOLDINGS INC",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "7974": {
-      "price": 8986,
-      "prevClose": 8656,
+      "price": 8671,
+      "prevClose": 9082,
       "currency": "JPY",
       "name": "NINTENDO CO LTD",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8001": {
-      "price": 2321.5,
-      "prevClose": 2216.5,
+      "price": 2354.5,
+      "prevClose": 2273,
       "currency": "JPY",
       "name": "ITOCHU CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8002": {
-      "price": 4766,
-      "prevClose": 4471,
+      "price": 4809,
+      "prevClose": 4512,
       "currency": "JPY",
       "name": "MARUBENI CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8031": {
-      "price": 4756,
-      "prevClose": 4557,
+      "price": 4783,
+      "prevClose": 4595,
       "currency": "JPY",
       "name": "MITSUI & CO",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8035": {
-      "price": 8723,
-      "prevClose": 8946,
+      "price": 8862,
+      "prevClose": 7871,
       "currency": "JPY",
       "name": "TOKYO ELECTRON",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8053": {
-      "price": 1643.5,
-      "prevClose": 1532.5,
+      "price": 1657.5,
+      "prevClose": 1530.5,
       "currency": "JPY",
       "name": "SUMITOMO CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8058": {
-      "price": 5292,
-      "prevClose": 4925,
+      "price": 5307,
+      "prevClose": 5050,
       "currency": "JPY",
       "name": "MITSUBISHI CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8306": {
-      "price": 3247,
-      "prevClose": 3156,
+      "price": 3311,
+      "prevClose": 3118,
       "currency": "JPY",
       "name": "MITSUBISHI UFJ FINANCIAL GROUP ",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8316": {
-      "price": 3094,
-      "prevClose": 3043,
+      "price": 3169,
+      "prevClose": 2980,
       "currency": "JPY",
       "name": "SUMITOMO MITSUI FINANCIAL GROUP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8411": {
-      "price": 7922,
-      "prevClose": 7711,
+      "price": 8176,
+      "prevClose": 7375,
       "currency": "JPY",
       "name": "MIZUHO FINANCIAL GROUP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8591": {
-      "price": 5718,
-      "prevClose": 5295,
+      "price": 5672,
+      "prevClose": 5413,
       "currency": "JPY",
       "name": "ORIX CORPORATION",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8604": {
-      "price": 1474.5,
-      "prevClose": 1434,
+      "price": 1483,
+      "prevClose": 1394,
       "currency": "JPY",
       "name": "NOMURA HOLDINGS INC.",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8725": {
-      "price": 5440,
-      "prevClose": 5203,
+      "price": 5428,
+      "prevClose": 5353,
       "currency": "JPY",
       "name": "MS&AD INS GP HLDGS",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "8766": {
-      "price": 595.7,
-      "prevClose": 585.1,
+      "price": 597.3,
+      "prevClose": 591.1,
       "currency": "JPY",
       "name": "TOKIO MARINE HOLDINGS INC",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "9020": {
-      "price": 3931,
-      "prevClose": 3989,
+      "price": 3908,
+      "prevClose": 4093,
       "currency": "JPY",
       "name": "EAST JAPAN RAILWAY CO",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "9022": {
-      "price": 4354,
-      "prevClose": 4373,
+      "price": 4331,
+      "prevClose": 4493,
       "currency": "JPY",
       "name": "CENTRAL JAPAN RAILWAY CO",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "9101": {
-      "price": 6771,
-      "prevClose": 6677,
+      "price": 6813,
+      "prevClose": 6674,
       "currency": "JPY",
       "name": "NIPPON YUSEN KABUSHIKI KAISHA",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "9104": {
-      "price": 6743,
-      "prevClose": 6570,
+      "price": 6812,
+      "prevClose": 6622,
       "currency": "JPY",
       "name": "MITSUI O.S.K. LINES LTD",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "9107": {
-      "price": 3195,
-      "prevClose": 3051,
+      "price": 3212,
+      "prevClose": 3069,
       "currency": "JPY",
       "name": "KAWASAKI KISEN KAISHA",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "9432": {
-      "price": 169,
-      "prevClose": 166.2,
+      "price": 168,
+      "prevClose": 169.3,
       "currency": "JPY",
       "name": "NTT INC",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "9433": {
-      "price": 2750,
-      "prevClose": 2777,
+      "price": 2763,
+      "prevClose": 2804.5,
       "currency": "JPY",
       "name": "KDDI CORPORATION",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "9434": {
-      "price": 232.8,
-      "prevClose": 238,
+      "price": 233.4,
+      "prevClose": 234.8,
       "currency": "JPY",
       "name": "SOFTBANK CORP.",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "9766": {
-      "price": 31050,
-      "prevClose": 29845,
+      "price": 30640,
+      "prevClose": 31190,
       "currency": "JPY",
       "name": "KONAMI GROUP CORPORATION",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "9983": {
-      "price": 84900,
-      "prevClose": 84040,
+      "price": 85210,
+      "prevClose": 85500,
       "currency": "JPY",
       "name": "FAST RETAILING CO LTD",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "9984": {
-      "price": 3089,
-      "prevClose": 3166,
+      "price": 3211,
+      "prevClose": 2894,
       "currency": "JPY",
       "name": "SOFTBANK GROUP CORP",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     }
   }
 }
